@@ -1,0 +1,13 @@
+**/target/
+.classpath
+.project
+.settings/
+.vscode/.ropeproject/
+.DS_Store
+node_modules/
+.next/
+.env
+.env.*
+!.env.example
+*.log
+prisma/generated/
