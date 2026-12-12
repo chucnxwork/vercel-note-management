@@ -19,7 +19,7 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
     signIn: "/login",
   },
   providers: [
-    Google(),
+    Google({}),
     Credentials({
       name: "Email and password",
       credentials: {
