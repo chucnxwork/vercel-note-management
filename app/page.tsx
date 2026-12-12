@@ -11,12 +11,12 @@ export default async function Home() {
   return (
     <main className="landing">
       <nav className="landing-nav">
-        <a className="brand" href="/">
+        <Link className="brand" href="/">
           <span className="brand-mark">
             <StickyNote size={19} />
           </span>
           <span>Paperly</span>
-        </a>
+        </Link>
         <Link className="button secondary" href="/login">
           Log in
         </Link>
