@@ -5,6 +5,9 @@
     "context": ".."
   },
   "workspaceFolder": "/workspaces/20261212VercelNoteManagement",
+  "remoteEnv": {
+    "WATCHPACK_POLLING": "true"
+  },
   "customizations": {
     "vscode": {
       "extensions": [
