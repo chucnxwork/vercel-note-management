@@ -5,9 +5,11 @@
     "context": ".."
   },
   "workspaceFolder": "/workspaces/20261212VercelNoteManagement",
-  "remoteEnv": {
-    "WATCHPACK_POLLING": "true"
-  },
+  // Instead of using WATCHPACK_POLLING (which is CPU consuming), we can use Dev Containers: Clone Repository in Container Volume... in VS Code
+  // Use WATCHPACK_POLLING only if we are mounting the workspace from the host machine (e.g., using Dev Containers: Open Folder in Container... in VS Code)
+  // "remoteEnv": {
+  //   "WATCHPACK_POLLING": "true"
+  // },
   "customizations": {
     "vscode": {
       "extensions": [
